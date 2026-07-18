@@ -1,5 +1,15 @@
 # 🔍 File System Forensic Analyser
 
+## 📸 Screenshots
+
+### Main Interface
+![Main Interface](screenshots/main-interface.png)
+
+### File Carving
+![File Carving](screenshots/file-carving.png)
+
+### Forensic Analysis
+![Analysis](screenshots/analysis.png)
 A comprehensive digital forensic tool for file system analysis and evidence recovery. This tool provides advanced capabilities for disk image analysis, deleted file recovery, timeline reconstruction, and metadata extraction.
 
 ![Forensic Tool](https://img.shields.io/badge/Forensics-Tool-blue)
