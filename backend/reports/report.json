@@ -1,0 +1,33 @@
+{
+  "image": "uploads/test_image.dd",
+  "generated": "2026-07-18T06:59:38.527230",
+  "files": [
+    {
+      "file": "carved_png_206206.png",
+      "path": "web_carved/carved_png_206206.png",
+      "created": "2026-07-18 06:59:35",
+      "modified": "2026-07-18 06:59:35",
+      "accessed": "2026-07-18 06:59:35",
+      "size": "1,316 bytes"
+    },
+    {
+      "file": "carved_jpg_102400.jpg",
+      "path": "web_carved/carved_jpg_102400.jpg",
+      "created": "2026-07-18 06:59:35",
+      "modified": "2026-07-18 06:59:35",
+      "accessed": "2026-07-18 06:59:35",
+      "size": "1,406 bytes"
+    }
+  ],
+  "metadata": [
+    {
+      "error": "cannot identify image file 'web_carved/carved_png_206206.png'",
+      "file": "carved_png_206206.png"
+    },
+    {
+      "error": "Truncated File Read",
+      "file": "carved_jpg_102400.jpg"
+    }
+  ],
+  "anomalies": []
+}
